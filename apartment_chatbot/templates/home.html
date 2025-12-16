@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apartment Chatbot</title>
+  <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body {
+      
+      background-size: cover;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      text-shadow: 1px 1px 4px rgb(79, 10, 190);
+    }
+
+    
+    .top-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px;
+      background-color: rgba(16, 137, 197, 0.789); 
+    }
+
+    .top-flex h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    .top-flex .links a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      padding: 8px 12px;
+      background-color: rgba(67, 84, 95, 0.192);
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    .top-flex .links a:hover {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+
+    
+    .bottom-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0px 0px;
+      background-color: rgba(105, 97, 103, 0.3);
+      flex-wrap: wrap;
+    }
+
+    .bottom-flex .left img {
+      max-width: 780px;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .bottom-flex .right {
+      max-width: 100%;
+      font-size: 1.5em;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .bottom-flex {
+        flex-direction: column;
+      }
+      .bottom-flex .right {
+        max-width: 80%;
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="top-flex">
+    <h1>Apartment Chatbot</h1>
+    <div class="links">
+      <a href="/index">Chatbot</a>
+      <a href="/admin">Admin Dashboard</a>
+    </div>
+  </div>
+
+  
+  <div class="bottom-flex">
+    <div class="left">
+      <img src="{{ url_for('static', filename='img.png') }}" alt="Apartment Image">
+    </div>
+    <div class="right">
+      <i><p>"Home is the nicest word there is."</p>
+      <p>"A happy apartment makes a happy life."</p>
+      <p>"Comfort and community, all under one roof."</p></i>
+    </div>
+  </div>
+</body>
+</html>
